@@ -2,9 +2,9 @@ const myPromise = new Promise((resolve, reject) => {
   const success = true;
 
   if (success) {
-    resolve('Операція виконана успішно!');
+    resolve('Success! Fetching data...');
   } else {
-    reject('Сталася помилка!');
+    reject('There was an internal error. Please, try again.');
   }
 });
 
@@ -14,4 +14,5 @@ myPromise
   } )
   .catch((error) => {
     console.error(error);
+
   });   
